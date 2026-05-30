@@ -1,0 +1,27 @@
+# 示例简历
+# 将你的简历保存为项目根目录下的 txt 文件，命名包含 "cv" 或 "简历" 即可自动识别
+# 例如: resume.txt, my-cv.txt, 张三-简历.txt
+
+张三
+邮箱: zhangsan@example.com | 手机: 138-xxxx-xxxx
+GitHub: github.com/zhangsan | 学校: XX大学 计算机科学硕士 2024届
+
+## 教育背景
+XX大学 | 计算机科学与技术 硕士 | 2022.09 - 2025.06
+- GPA: 3.8/4.0, 研究方向: 大语言模型/推荐系统
+
+## 项目经历
+
+### 基于LLM的智能问答系统 | 2024.03 - 2024.09
+- 设计并实现了基于 RAG 的企业知识库问答系统，支持 10万+ 文档的实时检索
+- 使用 LangChain + ChromaDB 构建向量检索管道，Top-5 召回率达 92%
+- 部署 LoRA 微调的 ChatGLM-6B 作为生成模型，推理延迟 < 2s
+
+### 多模态推荐系统 | 2023.09 - 2024.02
+- 设计了融合图文特征的推荐模型，在公司内部 A/B 测试中 CTR 提升 15%
+- 基于 CLIP 提取视觉特征，使用 Cross-Attention 融合文本与图像表征
+
+## 技能
+- 编程: Python, C++, SQL
+- 框架: PyTorch, HuggingFace Transformers, LangChain
+- 工具: Docker, Git, Linux

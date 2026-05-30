@@ -1,0 +1,4 @@
+source_platform,keyword,source_url,feed_id,title,author,published_at,content,ocr_text,image_urls,tags
+xiaohongshu,LLM算法面经,https://www.xiaohongshu.com/explore/example-note-id,example-note-id,RAG 面经：为什么要做 rerank,示例作者,2026-05-16,"问：BM25、向量召回、reranker 分别解决什么问题？RAG 如何评估召回质量？",,"https://example.com/image1.jpg;https://example.com/image2.jpg","RAG/AI搜索;LLM基础"
+xiaohongshu,算法手撕,https://www.xiaohongshu.com/explore/example-lc-206,example-lc-206,算法手撕：力扣 206 反转链表,示例作者,2026-05-16,"Q: LeetCode 206 怎么写？要求 O(1) 额外空间。",,,"手撕算法"
+

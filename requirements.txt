@@ -1,0 +1,8 @@
+# Web UI
+gradio>=4.40
+browser_cookie3>=0.20
+
+# Optional OCR support:
+# pillow
+# pytesseract
+
